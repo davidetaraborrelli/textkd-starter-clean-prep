@@ -1,0 +1,17 @@
+# venv
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# notebooks
+.ipynb_checkpoints/
+
+# data & results
+data/
+results/*
+!results/plots/
+!results/*.json

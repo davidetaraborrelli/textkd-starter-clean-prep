@@ -1,0 +1,15 @@
+{
+  "dataset": "20_newsgroups",
+  "n_train": 11314,
+  "n_test": 7532,
+  "raw_tfidf_logreg": {
+    "accuracy": 0.6833510355815189,
+    "f1_macro": 0.6712970934308258,
+    "seconds": 3.486060857772827
+  },
+  "clean_lemma_tfidf_logreg": {
+    "accuracy": 0.6719330855018587,
+    "f1_macro": 0.6584142182622508,
+    "seconds": 2.9259400367736816
+  }
+}
